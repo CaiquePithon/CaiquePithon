@@ -1,72 +1,93 @@
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=1000&size=37&pause=1000&color=32CD32&width=480&lines=Caique+Pithon)](https://git.io/typing-svg)
 
-- Graduando em Analise e Desenvolvimento de Sistemas
-- Dois anos de Estudo na Área de Tecnologia
-- Estagiando em uma empresa de Redes e Segurança
-<!-- - Estagiando na Íntegra Manutenção e Intalação de Equipamentos de Segurança -->
-<!-- ![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=CaiquePithon&show_icons=true&theme=merko) -->
+<h1 align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=35&pause=1000&color=32CD32&center=true&vCenter=true&width=500&lines=Caique+Pithon;DDesenvolvedor+de+Software;Java+%7C+Spring+Boot+%7C+Python" alt="Typing SVG" />
+</h1>
 
-## My social accounts:
+<h3 align="center">
+  Desenvolvedor em formação | Análise e Desenvolvimento de Sistemas
+</h3>
 
-<div style="margin: 0px; padding: 0px; display: flex;">
-    <a href="https://www.linkedin.com/in/caiquepithon/"><img align="center" alt=LinkedIn" src="https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+<p align="center">
+  <a href="https://www.linkedin.com/in/caiquepithon/">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://github.com/CaiquePithon">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
+
+---
+
+## 👨‍💻 Sobre mim
+
+Sou estudante de **Análise e Desenvolvimento de Sistemas**, com experiência prática em desenvolvimento de software e interesse em construir soluções tecnológicas que resolvam problemas reais.
+
+Atualmente, trabalho principalmente com desenvolvimento **Back-end**, utilizando Java e Spring Boot, além de possuir conhecimentos em desenvolvimento web, bancos de dados e Python.
+
+Tenho experiência profissional na área de tecnologia, atuando também no segmento de infraestrutura, redes e segurança digital.
+
+Atualmente, estou desenvolvendo projetos acadêmicos e pessoais, com destaque para o **Campus**, uma plataforma institucional voltada à centralização e divulgação de oportunidades acadêmicas.
+
+- 🎓 Graduando em Análise e Desenvolvimento de Sistemas.
+- 💻 Experiência com Java, Spring Boot e desenvolvimento de APIs REST.
+- 🗄️ Conhecimentos em modelagem e gerenciamento de bancos de dados.
+- 🔐 Experiência profissional com infraestrutura, redes e segurança digital.
+- 🚀 Sempre buscando aprender, desenvolver e aprimorar minhas habilidades.
+
+---
+
+## 🛠️ Tecnologias e linguagens
+
+<div align="center">
+
+  <img src="https://skillicons.dev/icons?i=java,spring,python,js,html,css" />
+
 </div>
-</br>
 
-<h2>
-Languages that I use:
-</h2>
-<div style="margin: 0px; padding: 0px; display: flex;">
-    <!--<img align="center" alt="C++" src="https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white">-->
-    <img align="center" alt="Python" src="https://img.shields.io/badge/Python-html?style=for-the-badge&logo=python&logoColor=white&labelColor=32CD32&color=32CD32">
-    <img align="center" alt="Java" src="https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white">
-    <img align="center" alt="JavaScript" src="https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E">
-    <img align="center" alt="HTML5" src="https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white">
-</div>
-</br>
+## 🗄️ Banco de dados
 
-<h2>
-Tools that I use:
-</h2>
-<div style="margin: 0px; padding: 0px; display: flex;">
-    <img align="center" alt="Figma" src="https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white">
-    <img align="center" alt="Unity" src="https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white">
-</div>
-</br>
+<div align="center">
 
-<h2>
-IDEs that I use the most:
-</h2>
+  <img src="https://skillicons.dev/icons?i=postgres,mysql" />
 
-<div style="margin: 0px; padding: 0px; display: flex;">
-    <img align="center" alt="Eclipse" src="https://img.shields.io/badge/Eclipse-FE7A16.svg?style=for-the-badge&logo=Eclipse&logoColor=white">
-    <img align="center" alt="IntelliJIDEA" src="https://img.shields.io/badge/IntelliJIDEA-000000.svg?style=for-the-badge&logo=intellij-idea&logoColor=white">
-    <img align="center" alt="Visual Studio Code" src="https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white">
 </div>
 
+## 🔧 Ferramentas e ambientes de desenvolvimento
 
-<!-- <h2>
-My stats:
-</h2>
+<div align="center">
 
-<a href="https://github.com/CaiquePithon">
-<center>
-    <img align="center" style="height: 180px;" alt="Caique Pithon Most Used Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=CaiquePithon&layout=compact&show_icons=true&bg_color=00000000&theme=transparent&title_color=32CD32&icon_color=7438b7">
-    <img align="center" style="height: 180px;" alt="Caique Pithon GitHub stats" src="https://github-readme-stats.vercel.app/api?username=CaiquePithon&show_icons=true&bg_color=00000000&&theme=transparent&title_color=32CD32&icon_color=7438b7">
-</center>
-</a>
-</center>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,idea,eclipse,figma,postman" />
 
-<h2>
-Some of the projects that I'm working on:
-</h2>
+</div>
 
-<center> -->
-<!--
-[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=CaiquePithon&repo=Jogo-do-Numero-Secreto&bg_color=00000000&theme=transparent&title_color=32CD32&icon_color=7438b7)](https://github.com/CaiquePithon/Jogo-do-Numero-Secreto)
-[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=CaiquePithon&repo=EstruturaDeDados&bg_color=00000000&theme=transparent&title_color=32CD32&icon_color=7438b7)](https://github.com/CaiquePithon/EstruturaDeDados) -->
-<!--[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=CaiquePithon&repo=ListaListaEncadeada&bg_color=00000000&theme=transparent&title_color=32CD32&icon_color=7438b7)](https://github.com/CaiquePithon/ListaListaEncadeada)-->
+---
 
-<!-- </br>
+## 🚀 Projetos em destaque
 
-</center> -->
+### Campus — Plataforma Institucional
+
+Plataforma desenvolvida como projeto de TCC, com o objetivo de centralizar e facilitar o acesso dos estudantes a projetos de extensão, pesquisa, eventos e oportunidades acadêmicas.
+
+**Tecnologias:** Java, Spring Boot, PostgreSQL e React Native.
+
+### Projetos pessoais e acadêmicos
+
+Desenvolvimento de aplicações, experimentos e soluções envolvendo programação, estruturas de dados, desenvolvimento web e integração de sistemas.
+
+---
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=CaiquePithon&show_icons=true&theme=transparent&title_color=32CD32&icon_color=32CD32&hide_border=true" />
+
+  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=CaiquePithon&layout=compact&theme=transparent&title_color=32CD32&hide_border=true" />
+
+</div>
+
+---
+
+<p align="center">
+  <i>"A melhor maneira de aprender é construindo."</i>
+</p>
