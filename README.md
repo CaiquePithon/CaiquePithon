@@ -1,6 +1,6 @@
 
 <h1 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=35&pause=1000&color=32CD32&center=true&vCenter=true&width=500&lines=Caique+Pithon;DDesenvolvedor+de+Software;Java+%7C+Spring+Boot+%7C+Python" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=30&pause=1000&color=32CD32&center=true&vCenter=true&width=650&lines=Caique+Pithon;Desenvolvedor+de+Software;Java+%7C+Spring+Boot+%7C+Python" alt="Typing SVG" />
 </h1>
 
 <h3 align="center">
@@ -10,9 +10,6 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/caiquepithon/">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://github.com/CaiquePithon">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
 </p>
 
@@ -73,18 +70,6 @@ Plataforma desenvolvida como projeto de TCC, com o objetivo de centralizar e fac
 ### Projetos pessoais e acadêmicos
 
 Desenvolvimento de aplicações, experimentos e soluções envolvendo programação, estruturas de dados, desenvolvimento web e integração de sistemas.
-
----
-
-## 📊 GitHub Statistics
-
-<div align="center">
-
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=CaiquePithon&show_icons=true&theme=transparent&title_color=32CD32&icon_color=32CD32&hide_border=true" />
-
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=CaiquePithon&layout=compact&theme=transparent&title_color=32CD32&hide_border=true" />
-
-</div>
 
 ---
 
